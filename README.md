@@ -3,9 +3,11 @@
 </p>
 
 # 💫 About Me:
-I’m a Junior Backend Developer working mainly with Node.js and Python. I create backend logic for web apps using Django and Express, and I work with databases like MongoDB to keep data organized and reliable.
+I'm a full-stack developer who builds websites and AI-powered automation for businesses. On the backend, I work mainly with Python (FastAPI, Flask, Django, aiogram) and Node.js (Express). On the frontend, I use React 19, Next.js, TypeScript, and Tailwind CSS. For data, I work with PostgreSQL, MongoDB, Supabase, and SQLite, and I'm comfortable with Linux server administration.
 
-I take tasks seriously and try to write clean, simple, and efficient code. I’m learning fast, enjoy solving problems, and like to make things work smoothly. My goal is to help build apps that are practical, stable, and easy to maintain.
+I create websites and web apps, AI chatbots and assistants for websites and Telegram, and automated workflows that take routine tasks off a team's hands. I work with LLM API integration, multi-agent workflows, and semantic automation to build solutions where AI handles repetitive work like answering client questions or processing requests.
+
+I take tasks seriously and try to write clean, simple, and efficient code. I handle the full cycle myself, from understanding the task to launch and support. My goal is to build practical solutions that save businesses time and are easy to maintain.
 
 
 ## 🌐 Socials:
