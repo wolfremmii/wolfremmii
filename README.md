@@ -8,7 +8,7 @@ I'm a full-stack developer who builds websites and AI-powered automation for bus
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMuNSA5SDd2MTEuNUgzLjV6TTUuMyAzLjNhMiAyIDAgMSAxIDAgNC4xIDIgMiAwIDAgMSAwLTQuMXpNOS40IDloMy40djEuNmMuNS0uOSAxLjYtMS45IDMuNC0xLjkgMy42IDAgNC4yIDIuNCA0LjIgNS41djYuM2gtMy41di01LjZjMC0xLjMgMC0zLTEuOS0zcy0yLjEgMS40LTIuMSAyLjl2NS43SDkuNHoiLz48L3N2Zz4%3D)]([https://www.linkedin.com/in/ВАШ_ПРОФИЛЬ](https://www.linkedin.com/in/sergei-web-development/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMuNSA5SDd2MTEuNUgzLjV6TTUuMyAzLjNhMiAyIDAgMSAxIDAgNC4xIDIgMiAwIDAgMSAwLTQuMXpNOS40IDloMy40djEuNmMuNS0uOSAxLjYtMS45IDMuNC0xLjkgMy42IDAgNC4yIDIuNCA0LjIgNS41djYuM2gtMy41di01LjZjMC0xLjMgMC0zLTEuOS0zcy0yLjEgMS40LTIuMSAyLjl2NS43SDkuNHoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/sergei-web-development/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wolfremmii) 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wolfremmi) 
 
@@ -16,5 +16,5 @@ I'm a full-stack developer who builds websites and AI-powered automation for bus
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=wolfremmii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wolfremmii&theme=dark&hide_border=false&layout=compact)
 
