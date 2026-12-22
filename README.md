@@ -4,8 +4,23 @@
 
 
 # 💫 About Me:
-I'm a Rust and full-stack developer. I build desktop apps in Rust, as well as websites and AI-powered automation for businesses.<br><br>Rust is my main language for desktop software. With it I made [Wavling](https://github.com/wolfremmii/Wavling), a widget that draws the music your computer is playing, [Wifling](https://github.com/wolfremmii/Wifling), which sends files between a computer and a phone over Wi-Fi, and [Sizeling](https://github.com/wolfremmii/Sizeling), which shows what takes the space on your disk.<br><br>For the web, I cover the full stack. On the backend, I work mainly with Python (FastAPI, Flask, Django, aiogram) and Node.js (Express). On the frontend, I use React 19, Next.js, TypeScript, and Tailwind CSS. For data, I work with PostgreSQL, MongoDB, Supabase, and SQLite, and I'm comfortable with Linux server administration.<br><br>I create desktop apps, websites and web apps, AI chatbots and assistants for websites and Telegram, and automated workflows that take routine tasks off a team's hands. I work with LLM API integration, multi-agent workflows, and semantic automation to build solutions where AI handles repetitive work like answering client questions or processing requests.<br><br>I take tasks seriously and try to write clean, simple, and efficient code. I handle the full cycle myself, from understanding the task to launch and support. My goal is to build practical solutions that save businesses time and are easy to maintain.<br>
 
+I'm a full-stack developer. I build websites, web apps, and AI-powered automation for businesses, and I also write fast desktop apps in **Rust**.
+
+**What I do:**
+- Websites and web apps, from landing pages to full products
+- AI chatbots and assistants for websites and Telegram
+- Automation that takes routine work off your team, like answering client questions or processing requests
+- Desktop apps and tools in Rust
+
+**Web stack:** React 19, Next.js, TypeScript, and Tailwind CSS on the frontend. Python (FastAPI, Flask, Django, aiogram) and Node.js (Express) on the backend. PostgreSQL, MongoDB, Supabase, and SQLite for data. I also integrate LLM APIs, build multi-agent workflows, and manage Linux servers.
+
+**Rust:** my choice for desktop software that has to be small and fast. My open-source projects:
+- [Wavling](https://github.com/wolfremmii/Wavling): a widget that draws the music your computer is playing
+- [Wifling](https://github.com/wolfremmii/Wifling): sends files between a computer and a phone over Wi-Fi
+- [Sizeling](https://github.com/wolfremmii/Sizeling): shows what takes up space on your disk
+
+I handle the full cycle myself, from understanding the task to launch and support. My goal is practical solutions that save businesses time and are easy to maintain.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMuNSA5SDd2MTEuNUgzLjV6TTUuMyAzLjNhMiAyIDAgMSAxIDAgNC4xIDIgMiAwIDAgMSAwLTQuMXpNOS40IDloMy40djEuNmMuNS0uOSAxLjYtMS45IDMuNC0xLjkgMy42IDAgNC4yIDIuNCA0LjIgNS41djYuM2gtMy41di01LjZjMC0xLjMgMC0zLTEuOS0zcy0yLjEgMS40LTIuMSAyLjl2NS43SDkuNHoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/sergei-web-development/)
